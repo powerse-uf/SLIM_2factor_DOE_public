@@ -1,4 +1,4 @@
-# slim-ccd: face-centered CCD for SLIM traveling-wave separations
+# SLIM-CCD: Face-centered CCD for SLIM traveling-wave separations
 
 `slim_ccd.py` designs, extracts and analyzes a two-factor face-centered central composite design (CCD) of traveling-wave (TW) frequency × TW amplitude, for separating two compounds by SLIM ion mobility–mass spectrometry. It models the drift-time difference (Δdt) and the peak width (FWHM) of each compound, calculates resolution (Rs), and recommends the frequency and amplitude that give high resolution with narrow peaks, within the instrument's frequency limit and the surfing limit.
 
