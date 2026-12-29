@@ -1,6 +1,5 @@
 # SLIM_2factor_DOE_public
 Face-centered CCD optimization of SLIM TW frequency and amplitude: run design, peak extraction, response-surface models and recommended settings. Public version 1.0. 
-Face-centered CCD optimization of SLIM TW frequency and amplitude: run-sheet design, peak extraction, response-surface models and recommended settings.
 
 slim_ccd.py: face-centered CCD for SLIM traveling-wave separations
 
