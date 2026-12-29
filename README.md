@@ -12,7 +12,7 @@ This repository accompanies [paper citation and DOI, to be added]. It contains t
 |---|---|
 | `slim_ccd.py` | The program (version 1.7): `design`, `extract`, `analyze` and `simulate` (simulate is for testing only). |
 | `slim_ccd_gui.py` | The graphical interface. Keep it in the same folder as `slim_ccd.py`. |
-| `data/oct29_run_sheet.xlsx` | The run sheet of the Oct 29, 2026 design, in the order the runs were acquired. |
+| `data/oct29_doe/oct29_run_sheet.xlsx` | The run sheet of the Oct 29, 2026 design, in the order the runs were acquired. |
 | `data/oct29_doe/DOE_1.csv` … `DOE_15.csv` | Exported arrival-time distributions (m/z 179, [M − H]⁻) of D-allose and D-fructose for runs 1–15. Runs 1–13 are the design; runs 14 and 15 are the validation runs at 15 V. |
 | `LICENSE` | License terms. |
 
@@ -31,7 +31,7 @@ The GUI uses tkinter, which is included with most Python installations.
 From the repository folder:
 
 ```bash
-python slim_ccd.py extract --sheet data/oct29_run_sheet.xlsx --data data/oct29_doe --out oct29_filled.xlsx
+python slim_ccd.py extract --sheet data/oct29_doe/oct29_run_sheet.xlsx --data data/oct29_doe --out oct29_filled.xlsx
 python slim_ccd.py analyze --sheet oct29_filled.xlsx --outdir oct29_results
 ```
 
