@@ -41,7 +41,7 @@ OPT_KEYS_16 = ("rs_min", "rs_target", "w_rs", "w_narrow", "w_speed", "w_sig")
 # A folder (searched for slim_ccd.py or a renamed copy) or the full path of the script itself.
 # Searched first; then the folder last chosen in the window; then the folder this file is in.
 # ---------------------------------------------------------------------------------------------------
-ENGINE_PATH = "/Users/esabella/PyCharmMiscProject/SLIM optimization/2-Factor"
+ENGINE_PATH = ""
 
 # Fructose/allose setup used on Oct 29, 2026 (the defaults, and the built-in example)
 DEFAULTS = {
